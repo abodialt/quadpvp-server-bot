@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "24_7bott",
+    "username": "SurvivalBot24",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "Quadpvp.aternos.me",
-    "port":  60504,
+    "ip": "survivality89.aternos.me",
+    "port":  33134,
     "version": "1.21.11",
     "try-creative": false
   },
