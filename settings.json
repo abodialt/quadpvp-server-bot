@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "quadpvp.aternos.me",
-    "port":  60504,
+    "ip": "survivality89.aternos.me",
+    "port":  33134,
     "version": "1.21.11",
     "try-creative": false
   },
